@@ -1,0 +1,36 @@
+.login-btn {
+    background-color: rgb(161, 125, 245);
+    color: #fff; 
+    width: 80px;
+    border: none;
+    border-radius: 50px; 
+    transition: background-color 0.3s ease-in-out;
+}
+
+.login-btn:hover {
+    background-color: rgb(204, 188, 246); 
+    color: #070707;
+}
+
+/* Make sure the navbar items are centered properly */
+.navbar-nav {
+    text-align: center;
+}
+
+
+@media (max-width: 767.98px) {
+  
+    .text-center.text-md-start {
+        margin-bottom: 2rem; /* Adds space between text and image when stacked */
+    }
+
+    /* Add space below the navbar form when it stacks */
+    .navbar .d-flex {
+        margin-top: 1rem;
+    }
+}
+
+
+
+
+
